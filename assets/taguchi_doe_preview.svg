@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="Taguchi L9 Main Effects Signal-to-Noise and ANOVA Contribution">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1628"/>
+      <stop offset="100%" stop-color="#0D1D35"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="920" height="420" rx="12" fill="url(#bgGrad)" stroke="#1E3454" stroke-width="1.5"/>
+  <rect x="24" y="20" width="4" height="36" rx="2" fill="#E5B45B"/>
+  <text x="38" y="36" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Taguchi L9 Experimental Design: S/N Main Effects &amp; ANOVA</text>
+  <text x="38" y="54" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">Commercial promo economy optimization · Larger-is-Better S/N (dB) · 4 noise regimes</text>
+  <rect x="652" y="22" width="244" height="28" rx="14" fill="#10203A" stroke="#E5B45B" stroke-width="1"/>
+  <text x="774" y="40" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">9 trials vs. 81 full-factorial (-88.9%)</text>
+  <rect x="24" y="72" width="484" height="310" rx="8" fill="#10203A" stroke="#1D3251" stroke-width="1"/>
+  <text x="40" y="95" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Main-Effects Plot for Mean S/N Ratio (dB)</text>
+  <text x="40" y="112" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Gold nodes mark optimal level per factor · Dashed line = Grand Mean (70.24 dB)</text>
+  <line x1="64" y1="322.0" x2="490" y2="322.0" stroke="#1D3251" stroke-width="1"/>
+  <text x="58" y="325.0" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">69.44</text>
+  <line x1="64" y1="258.6" x2="490" y2="258.6" stroke="#1D3251" stroke-width="1"/>
+  <text x="58" y="261.6" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">70.01</text>
+  <line x1="64" y1="193.4" x2="490" y2="193.4" stroke="#1D3251" stroke-width="1"/>
+  <text x="58" y="196.4" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">70.60</text>
+  <line x1="64" y1="130.0" x2="490" y2="130.0" stroke="#1D3251" stroke-width="1"/>
+  <text x="58" y="133.0" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">71.17</text>
+  <line x1="64" y1="232.9" x2="490" y2="232.9" stroke="#8FA6C6" stroke-width="1.1" stroke-dasharray="4,3" opacity="0.85"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="82.0,301.9 117.2,150.1 152.5,246.7"/>
+  <text x="117.2" y="338" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Offer</text>
+  <circle cx="82.0" cy="301.9" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="82.0" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Flat</text>
+  <circle cx="117.2" cy="150.1" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="117.2" y="352" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">Mult</text>
+  <circle cx="152.5" cy="246.7" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="152.5" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Reb</text>
+  <line x1="170.5" y1="130" x2="170.5" y2="322" stroke="#1A2D49" stroke-width="1"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="188.5,272.4 223.8,174.8 259.0,251.4"/>
+  <text x="223.8" y="338" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Reward</text>
+  <circle cx="188.5" cy="272.4" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="188.5" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">$15</text>
+  <circle cx="223.8" cy="174.8" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="223.8" y="352" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">$30</text>
+  <circle cx="259.0" cy="251.4" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="259.0" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">$50</text>
+  <line x1="277.0" y1="130" x2="277.0" y2="322" stroke="#1A2D49" stroke-width="1"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="295.0,256.7 330.2,244.1 365.5,197.9"/>
+  <text x="330.2" y="338" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Cadence</text>
+  <circle cx="295.0" cy="256.7" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="295.0" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Wkly</text>
+  <circle cx="330.2" cy="244.1" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="330.2" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Biwk</text>
+  <circle cx="365.5" cy="197.9" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="365.5" y="352" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">Wknd</text>
+  <line x1="383.5" y1="130" x2="383.5" y2="322" stroke="#1A2D49" stroke-width="1"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="401.5,225.2 436.8,230.3 472.0,243.2"/>
+  <text x="436.8" y="338" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Channel</text>
+  <circle cx="401.5" cy="225.2" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="401.5" y="352" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">SMS</text>
+  <circle cx="436.8" cy="230.3" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="436.8" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Kiosk</text>
+  <circle cx="472.0" cy="243.2" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="472.0" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Mail</text>
+  <text x="40" y="374" fill="#38D39F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Optimal: Offer=Tiered Multiplier · Reward=$30 · Cadence=Weekend-Only · Channel=SMS + App</text>
+  <rect x="524" y="72" width="372" height="310" rx="8" fill="#10203A" stroke="#1D3251" stroke-width="1"/>
+  <text x="540" y="95" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">ANOVA Factor Contribution (P%)</text>
+  <text x="540" y="112" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Delivery_Channel pooled into residual error (df=2)</text>
+  <text x="540" y="144" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Offer Mechanic</text>
+  <text x="540" y="158" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">SS=2.850 · df=2 · F=68.4</text>
+  <rect x="656" y="138" width="170" height="12" rx="3" fill="#0B1628"/>
+  <rect x="656" y="138" width="105" height="12" rx="3" fill="#22C1C3"/>
+  <text x="880" y="148" text-anchor="end" fill="#22C1C3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">61.57%</text>
+  <text x="540" y="186" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Reward Tier</text>
+  <text x="540" y="200" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">SS=1.274 · df=2 · F=30.5</text>
+  <rect x="656" y="180" width="170" height="12" rx="3" fill="#0B1628"/>
+  <rect x="656" y="180" width="47" height="12" rx="3" fill="#E5B45B"/>
+  <text x="880" y="190" text-anchor="end" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">27.52%</text>
+  <text x="540" y="228" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Cadence</text>
+  <text x="540" y="242" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">SS=0.463 · df=2 · F=11.1</text>
+  <rect x="656" y="222" width="170" height="12" rx="3" fill="#0B1628"/>
+  <rect x="656" y="222" width="17" height="12" rx="3" fill="#38D39F"/>
+  <text x="880" y="232" text-anchor="end" fill="#38D39F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">10.01%</text>
+  <text x="540" y="270" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Error (Pooled Ch.)</text>
+  <text x="540" y="284" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">SS=0.042 · df=2 · pooled</text>
+  <rect x="656" y="264" width="170" height="12" rx="3" fill="#0B1628"/>
+  <rect x="656" y="264" width="4" height="12" rx="3" fill="#6F86A6"/>
+  <text x="880" y="274" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">0.90%</text>
+  <rect x="540" y="304" width="340" height="62" rx="6" fill="#0B1628" stroke="#1D3251" stroke-width="1"/>
+  <text x="554" y="324" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700">CONFIRMATION S/N PREDICTION</text>
+  <text x="554" y="348" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">70.24 dB → 71.82 dB</text>
+  <text x="866" y="348" text-anchor="end" fill="#38D39F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">+1.58 dB</text>
+  <text x="24" y="403" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">Pure Python 3.12 Taguchi Orthogonal Array Engine (L4/L8/L9/L16/L18) · Seed 2203 · Shemal Dave, PhD, PMP</text>
+  <text x="896" y="403" text-anchor="end" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600">dr-danalytics.com/about</text>
+</svg>
