@@ -1,0 +1,52 @@
+name: Profile & Sandbox CI
+
+on:
+  push:
+    branches: [main, "overhaul/**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-profile-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify README local links, images, and SVG XML
+        run: |
+          python -c "
+          import re
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          readme = Path('README.md').read_text(encoding='utf-8')
+          targets = re.findall(r'(?:src|href)=\"([^\"]+)\"|!\[[^\]]*\]\(([^)]+)\)|\[[^\]]+\]\(([^)]+)\)', readme)
+          flat = [t for group in targets for t in group if t]
+          local = [t for t in flat if t.startswith('./') or (not t.startswith(('http://', 'https://', 'mailto:', '#')))]
+          missing = []
+          for rel in local:
+              clean = rel.split('#')[0]
+              if not Path(clean).exists():
+                  missing.append(clean)
+          assert not missing, f'Missing local targets in README.md: {missing}'
+          for svg in Path('assets').glob('*.svg'):
+              ET.parse(svg)
+          print(f'Verified {len(local)} local README targets and {len(list(Path(\"assets\").glob(\"*.svg\")))} SVGs.')
+          "
+
+  test-projects-sandbox:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install sandbox dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run sandbox unit tests
+        run: python -m unittest discover -s tests -v
