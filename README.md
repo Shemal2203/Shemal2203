@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://shemal2203.github.io/"><img alt="Interactive Suite Hub" src="https://img.shields.io/badge/Interactive%20Suite%20Hub-6%20Live%20Labs-38D39F?style=for-the-badge" /></a>
   <a href="https://dr-danalytics.com/demo"><img alt="Live Nucleus Demo" src="https://img.shields.io/badge/Live%20Nucleus%20Demo-E5B45B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=0B1628" /></a>
   <a href="https://dr-danalytics.com/"><img alt="Dr.D-Analytics Services" src="https://img.shields.io/badge/Dr.D--Analytics%20Services-176A73?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" /></a>
   <a href="https://dr-danalytics.com/intelligence"><img alt="Dr.D Intelligence" src="https://img.shields.io/badge/Dr.D%20Intelligence-14263D?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" /></a>
@@ -37,7 +38,7 @@ flowchart LR
 
 ## Flagship Open-Source Engineering
 
-Five standalone, zero-dependency Python 3.12 repositories implementing the core statistical and architectural pillars behind my production work — each verified with unit tests, GitHub Actions CI, and a **live zero-backend interactive browser simulator** connected as a unified **Decision Science & Applied AI Suite** (`01 Govern → 02 Forecast → 03 Experiment → 04 Attribute → 05 Simulate`):
+Six standalone, zero-dependency Python 3.12 repositories implementing the core statistical and architectural pillars behind my production work — each verified with unit tests (**105/105 passing**), GitHub Actions CI, and a **live zero-backend interactive browser simulator** linked from the unified [**`shemal2203.github.io`**](https://shemal2203.github.io/) hub (`01 Govern → 02 Forecast → 03 Experiment → 04 Attribute → 05 Simulate → 06 Retain`):
 
 | Repository & Live Lab | Problem Solved & Architecture | Verified Benchmark & Tests | CI |
 | :--- | :--- | :--- | :---: |
@@ -46,6 +47,7 @@ Five standalone, zero-dependency Python 3.12 repositories implementing the core 
 | [**`taguchi-doe-optimizer`**](https://github.com/Shemal2203/taguchi-doe-optimizer) · [Live Web Lab](https://shemal2203.github.io/taguchi-doe-optimizer/) | Orthogonally verified `L4`/`L8`/`L9`/`L16`/`L18` experimental designs, all 3 Signal-to-Noise objectives, ANOVA contribution with error pooling & confirmation | `L9` promo study replaces `81` trials with `9` (**-88.9% test cost**), **+1.58 dB** gain · **18/18 tests** | [![CI](https://github.com/Shemal2203/taguchi-doe-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/taguchi-doe-optimizer/actions/workflows/ci.yml) |
 | [**`capital-attribution-lab`**](https://github.com/Shemal2203/capital-attribution-lab) · [Live Web Lab](https://shemal2203.github.io/capital-attribution-lab/) | Two-way fixed-effects solver separating product quality from zone placement, 45% displacement netting & 6-Rung Proof Ladder (`Series 02` model) | `r = 0.9999` effect recovery; **+451.2% ROI** vs **-36.4%** Naive Bottom-10% (**$205,632** capex saved) · **16/16 tests** | [![CI](https://github.com/Shemal2203/capital-attribution-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/capital-attribution-lab/actions/workflows/ci.yml) |
 | [**`igaming-economy-simulator`**](https://github.com/Shemal2203/igaming-economy-simulator) · [Live Web Lab](https://shemal2203.github.io/igaming-economy-simulator/) | Monte Carlo paytable RTP/Hold/VI decomposition, 100k-spin CLT convergence funnel, player wallet survival & 30-day promotional reinvestment NGR optimizer | `7.49%` empirical vs `7.60%` theo hold; Tuned Hybrid @ `12%` promo yields **+21.6%** vs Core Video (**+110.8%** vs High-Vol) Cash NGR · **18/18 tests** | [![CI](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml) |
+| [**`player-survival-ltv-lab`**](https://github.com/Shemal2203/player-survival-ltv-lab) · [Live Web Lab](https://shemal2203.github.io/player-survival-ltv-lab/) | Kaplan-Meier survival curves + Greenwood 95% bounds, Mantel-Cox log-rank tests, Cox PH Newton-Raphson MLE & 180-day Cash LTV uplift targeting | Cox `C = 0.7698`, Log-Rank $\chi^2 = 339.3$; **+1,564.4% ROI** vs **+38.4%** Blanket Top-Risk (**+$117.3k** net LTV) · **18/18 tests** | [![CI](https://github.com/Shemal2203/player-survival-ltv-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/player-survival-ltv-lab/actions/workflows/ci.yml) |
 
 <table>
   <tr>
@@ -81,12 +83,19 @@ Five standalone, zero-dependency Python 3.12 repositories implementing the core 
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
+    <td width="50%" align="center">
       <a href="https://shemal2203.github.io/igaming-economy-simulator/">
-        <img src="./assets/igaming_economy_preview.svg" alt="iGaming Economy Hold Convergence and 30-Day Cohort NGR Optimization" width="75%" />
+        <img src="./assets/igaming_economy_preview.svg" alt="iGaming Economy Hold Convergence and 30-Day Cohort NGR Optimization" width="100%" />
       </a>
       <br />
       <a href="https://shemal2203.github.io/igaming-economy-simulator/"><img alt="Launch iGaming Economy Simulator" src="https://img.shields.io/badge/05%20Launch%20Interactive%20Lab-%E2%86%92%20igaming--economy--simulator-38D39F?style=flat-square" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://shemal2203.github.io/player-survival-ltv-lab/">
+        <img src="./assets/survival_ltv_preview.svg" alt="Player Survival Curves and Uplift-Gated LTV Retention Frontier" width="100%" />
+      </a>
+      <br />
+      <a href="https://shemal2203.github.io/player-survival-ltv-lab/"><img alt="Launch Player Survival LTV Lab" src="https://img.shields.io/badge/06%20Launch%20Interactive%20Lab-%E2%86%92%20player--survival--ltv--lab-E5B45B?style=flat-square" /></a>
     </td>
   </tr>
 </table>
