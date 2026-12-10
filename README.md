@@ -37,39 +37,47 @@ flowchart LR
 
 ## Flagship Open-Source Engineering
 
-Five standalone, zero-dependency Python 3.12 repositories implementing the core statistical and architectural pillars behind my production work — each verified with unit tests and GitHub Actions CI:
+Five standalone, zero-dependency Python 3.12 repositories implementing the core statistical and architectural pillars behind my production work — each verified with unit tests, GitHub Actions CI, and a **live zero-backend interactive browser simulator** connected as a unified **Decision Science & Applied AI Suite** (`01 Govern → 02 Forecast → 03 Experiment → 04 Attribute → 05 Simulate`):
 
-| Repository | Problem Solved & Architecture | Verified Benchmark & Tests | CI |
+| Repository & Live Lab | Problem Solved & Architecture | Verified Benchmark & Tests | CI |
 | :--- | :--- | :--- | :---: |
-| [**`nucleus-governed-mcp`**](https://github.com/Shemal2203/nucleus-governed-mcp) | Canonical SQL semantic views + JSON-RPC 2.0 MCP stdio server with DB-level RBAC row-level security, read-only SQL allowlist, timeouts & audit ledger | `14,976` fact rows (`$1.15B` handle), blocks DDL/`sqlite_master`/`OR 1=1` bypasses · **19/19 tests** | [![CI](https://github.com/Shemal2203/nucleus-governed-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/nucleus-governed-mcp/actions/workflows/ci.yml) |
-| [**`multisite-holtwinters-anomaly`**](https://github.com/Shemal2203/multisite-holtwinters-anomaly) | Additive & multiplicative damped Holt-Winters with expanding-window CV, 80%/95% bands & composite severity scoring (`Network → Region → Location`) | **1.91%** clean holdout WAPE vs **9.76%** Seasonal Naive across `30` sites (`30/30` beat baseline) · **16/16 tests** | [![CI](https://github.com/Shemal2203/multisite-holtwinters-anomaly/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/multisite-holtwinters-anomaly/actions/workflows/ci.yml) |
-| [**`taguchi-doe-optimizer`**](https://github.com/Shemal2203/taguchi-doe-optimizer) | Orthogonally verified `L4`/`L8`/`L9`/`L16`/`L18` experimental designs, all 3 Signal-to-Noise objectives, ANOVA contribution with error pooling & confirmation | `L9` promo study replaces `81` trials with `9` (**-88.9% test cost**), **+1.58 dB** gain · **18/18 tests** | [![CI](https://github.com/Shemal2203/taguchi-doe-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/taguchi-doe-optimizer/actions/workflows/ci.yml) |
-| [**`capital-attribution-lab`**](https://github.com/Shemal2203/capital-attribution-lab) | Two-way fixed-effects solver separating product quality from zone placement, 45% displacement netting & 6-Rung Proof Ladder (`Series 02` model) | `r = 0.9999` effect recovery; **+451.2% ROI** vs **-36.4%** Naive Bottom-10% (**$205,632** capex saved) · **16/16 tests** | [![CI](https://github.com/Shemal2203/capital-attribution-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/capital-attribution-lab/actions/workflows/ci.yml) |
-| [**`igaming-economy-simulator`**](https://github.com/Shemal2203/igaming-economy-simulator) · [Live Web Simulator](https://shemal2203.github.io/igaming-economy-simulator/) | Monte Carlo paytable RTP/Hold/VI decomposition, 100k-spin CLT convergence funnel, player wallet survival & 30-day promotional reinvestment NGR optimizer | `7.49%` empirical vs `7.60%` theo hold; Tuned Hybrid @ `12%` promo yields **+21.6%** vs Core Video (**+110.8%** vs High-Vol) Cash NGR · **18/18 tests** | [![CI](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml) |
+| [**`nucleus-governed-mcp`**](https://github.com/Shemal2203/nucleus-governed-mcp) · [Live Web Lab](https://shemal2203.github.io/nucleus-governed-mcp/) | Canonical SQL semantic views + JSON-RPC 2.0 MCP stdio server with DB-level RBAC row-level security, read-only SQL allowlist, timeouts & audit ledger | `14,976` fact rows (`$1.15B` handle), blocks DDL/`sqlite_master`/`OR 1=1` bypasses · **19/19 tests** | [![CI](https://github.com/Shemal2203/nucleus-governed-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/nucleus-governed-mcp/actions/workflows/ci.yml) |
+| [**`multisite-holtwinters-anomaly`**](https://github.com/Shemal2203/multisite-holtwinters-anomaly) · [Live Web Lab](https://shemal2203.github.io/multisite-holtwinters-anomaly/) | Additive & multiplicative damped Holt-Winters with expanding-window CV, 80%/95% bands & composite severity scoring (`Network → Region → Location`) | **1.91%** clean holdout WAPE vs **9.76%** Seasonal Naive across `30` sites (`30/30` beat baseline) · **16/16 tests** | [![CI](https://github.com/Shemal2203/multisite-holtwinters-anomaly/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/multisite-holtwinters-anomaly/actions/workflows/ci.yml) |
+| [**`taguchi-doe-optimizer`**](https://github.com/Shemal2203/taguchi-doe-optimizer) · [Live Web Lab](https://shemal2203.github.io/taguchi-doe-optimizer/) | Orthogonally verified `L4`/`L8`/`L9`/`L16`/`L18` experimental designs, all 3 Signal-to-Noise objectives, ANOVA contribution with error pooling & confirmation | `L9` promo study replaces `81` trials with `9` (**-88.9% test cost**), **+1.58 dB** gain · **18/18 tests** | [![CI](https://github.com/Shemal2203/taguchi-doe-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/taguchi-doe-optimizer/actions/workflows/ci.yml) |
+| [**`capital-attribution-lab`**](https://github.com/Shemal2203/capital-attribution-lab) · [Live Web Lab](https://shemal2203.github.io/capital-attribution-lab/) | Two-way fixed-effects solver separating product quality from zone placement, 45% displacement netting & 6-Rung Proof Ladder (`Series 02` model) | `r = 0.9999` effect recovery; **+451.2% ROI** vs **-36.4%** Naive Bottom-10% (**$205,632** capex saved) · **16/16 tests** | [![CI](https://github.com/Shemal2203/capital-attribution-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/capital-attribution-lab/actions/workflows/ci.yml) |
+| [**`igaming-economy-simulator`**](https://github.com/Shemal2203/igaming-economy-simulator) · [Live Web Lab](https://shemal2203.github.io/igaming-economy-simulator/) | Monte Carlo paytable RTP/Hold/VI decomposition, 100k-spin CLT convergence funnel, player wallet survival & 30-day promotional reinvestment NGR optimizer | `7.49%` empirical vs `7.60%` theo hold; Tuned Hybrid @ `12%` promo yields **+21.6%** vs Core Video (**+110.8%** vs High-Vol) Cash NGR · **18/18 tests** | [![CI](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml) |
 
 <table>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/Shemal2203/nucleus-governed-mcp">
+    <td width="50%" align="center">
+      <a href="https://shemal2203.github.io/nucleus-governed-mcp/">
         <img src="./assets/nucleus_mcp_preview.svg" alt="Nucleus Governed Semantic Layer and Audited MCP Summary" width="100%" />
       </a>
+      <br />
+      <a href="https://shemal2203.github.io/nucleus-governed-mcp/"><img alt="Launch Governed MCP Sandbox" src="https://img.shields.io/badge/01%20Launch%20Interactive%20Lab-%E2%86%92%20nucleus--governed--mcp-38D39F?style=flat-square" /></a>
     </td>
-    <td width="50%">
-      <a href="https://github.com/Shemal2203/multisite-holtwinters-anomaly">
+    <td width="50%" align="center">
+      <a href="https://shemal2203.github.io/multisite-holtwinters-anomaly/">
         <img src="./assets/holtwinters_anomaly_preview.svg" alt="Multi-Site Holt-Winters Forecast and Severity-Ranked Anomaly Queue" width="100%" />
       </a>
+      <br />
+      <a href="https://shemal2203.github.io/multisite-holtwinters-anomaly/"><img alt="Launch Holt-Winters Command Center" src="https://img.shields.io/badge/02%20Launch%20Interactive%20Lab-%E2%86%92%20multisite--holtwinters--anomaly-22C1C3?style=flat-square" /></a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/Shemal2203/taguchi-doe-optimizer">
+    <td width="50%" align="center">
+      <a href="https://shemal2203.github.io/taguchi-doe-optimizer/">
         <img src="./assets/taguchi_doe_preview.svg" alt="Taguchi L9 Main Effects Signal-to-Noise and ANOVA Contribution" width="100%" />
       </a>
+      <br />
+      <a href="https://shemal2203.github.io/taguchi-doe-optimizer/"><img alt="Launch Taguchi DOE Optimizer" src="https://img.shields.io/badge/03%20Launch%20Interactive%20Lab-%E2%86%92%20taguchi--doe--optimizer-E5B45B?style=flat-square" /></a>
     </td>
-    <td width="50%">
-      <a href="https://github.com/Shemal2203/capital-attribution-lab">
+    <td width="50%" align="center">
+      <a href="https://shemal2203.github.io/capital-attribution-lab/">
         <img src="./assets/capital_attribution_preview.svg" alt="Two-Way Fixed-Effects Attribution Matrix and Capital ROI Comparison" width="100%" />
       </a>
+      <br />
+      <a href="https://shemal2203.github.io/capital-attribution-lab/"><img alt="Launch Capital Attribution Lab" src="https://img.shields.io/badge/04%20Launch%20Interactive%20Lab-%E2%86%92%20capital--attribution--lab-38D39F?style=flat-square" /></a>
     </td>
   </tr>
   <tr>
@@ -78,7 +86,7 @@ Five standalone, zero-dependency Python 3.12 repositories implementing the core 
         <img src="./assets/igaming_economy_preview.svg" alt="iGaming Economy Hold Convergence and 30-Day Cohort NGR Optimization" width="75%" />
       </a>
       <br />
-      <a href="https://shemal2203.github.io/igaming-economy-simulator/"><img alt="Launch Interactive Simulator" src="https://img.shields.io/badge/Launch%20Interactive%20Simulator-%E2%86%92%20shemal2203.github.io%2Figaming--economy--simulator-38D39F?style=flat-square" /></a>
+      <a href="https://shemal2203.github.io/igaming-economy-simulator/"><img alt="Launch iGaming Economy Simulator" src="https://img.shields.io/badge/05%20Launch%20Interactive%20Lab-%E2%86%92%20igaming--economy--simulator-38D39F?style=flat-square" /></a>
     </td>
   </tr>
 </table>
