@@ -13,6 +13,18 @@ I'm a business intelligence and analytics leader with a research background in e
 
 My work sits at the intersection of business strategy, data engineering, applied AI and analytics leadership. I care as much about the decision a model enables as the technology behind it.
 
+## Featured projects
+
+Three runnable demos with synthetic data. Each includes source code, sample results and a walkthrough.
+
+| Project | What it demonstrates |
+| :--- | :--- |
+| [**AI Analytics Copilot**](https://github.com/Shemal2203/Shemal2203/tree/main/projects/ai_analytics_copilot) | Ask sales questions in plain English and inspect the SQL, filters and results. Runs offline or with an OpenAI model. |
+| [**Enterprise Revenue Forecasting**](https://github.com/Shemal2203/Shemal2203/tree/main/projects/enterprise_revenue_forecasting) | Compare forecasting methods on held-out data and test six-month revenue scenarios by segment. |
+| [**Customer Churn Intelligence**](https://github.com/Shemal2203/Shemal2203/tree/main/projects/customer_churn_intelligence) | Score next-month churn risk, measure lift at a fixed contact capacity and export a retention queue. |
+
+[Run the dashboard and reproduce the results](https://github.com/Shemal2203/Shemal2203/tree/main/projects#run-the-dashboard).
+
 ## Areas of focus
 
 | Focus | Applications |
