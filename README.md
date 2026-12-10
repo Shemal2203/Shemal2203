@@ -45,7 +45,7 @@ Five standalone, zero-dependency Python 3.12 repositories implementing the core 
 | [**`multisite-holtwinters-anomaly`**](https://github.com/Shemal2203/multisite-holtwinters-anomaly) | Additive & multiplicative damped Holt-Winters with expanding-window CV, 80%/95% bands & composite severity scoring (`Network → Region → Location`) | **1.91%** clean holdout WAPE vs **9.76%** Seasonal Naive across `30` sites (`30/30` beat baseline) · **16/16 tests** | [![CI](https://github.com/Shemal2203/multisite-holtwinters-anomaly/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/multisite-holtwinters-anomaly/actions/workflows/ci.yml) |
 | [**`taguchi-doe-optimizer`**](https://github.com/Shemal2203/taguchi-doe-optimizer) | Orthogonally verified `L4`/`L8`/`L9`/`L16`/`L18` experimental designs, all 3 Signal-to-Noise objectives, ANOVA contribution with error pooling & confirmation | `L9` promo study replaces `81` trials with `9` (**-88.9% test cost**), **+1.58 dB** gain · **18/18 tests** | [![CI](https://github.com/Shemal2203/taguchi-doe-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/taguchi-doe-optimizer/actions/workflows/ci.yml) |
 | [**`capital-attribution-lab`**](https://github.com/Shemal2203/capital-attribution-lab) | Two-way fixed-effects solver separating product quality from zone placement, 45% displacement netting & 6-Rung Proof Ladder (`Series 02` model) | `r = 0.9999` effect recovery; **+451.2% ROI** vs **-36.4%** Naive Bottom-10% (**$205,632** capex saved) · **16/16 tests** | [![CI](https://github.com/Shemal2203/capital-attribution-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/capital-attribution-lab/actions/workflows/ci.yml) |
-| [**`igaming-economy-simulator`**](https://github.com/Shemal2203/igaming-economy-simulator) | Monte Carlo paytable RTP/Hold/VI decomposition, 100k-spin CLT convergence funnel, player wallet survival & 30-day promotional reinvestment NGR optimizer | `7.49%` empirical vs `7.60%` theo hold; Tuned Hybrid @ `12%` promo yields **+21.6%** vs Core Video (**+110.8%** vs High-Vol) Cash NGR · **18/18 tests** | [![CI](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml) |
+| [**`igaming-economy-simulator`**](https://github.com/Shemal2203/igaming-economy-simulator) · [Live Web Simulator](https://shemal2203.github.io/igaming-economy-simulator/) | Monte Carlo paytable RTP/Hold/VI decomposition, 100k-spin CLT convergence funnel, player wallet survival & 30-day promotional reinvestment NGR optimizer | `7.49%` empirical vs `7.60%` theo hold; Tuned Hybrid @ `12%` promo yields **+21.6%** vs Core Video (**+110.8%** vs High-Vol) Cash NGR · **18/18 tests** | [![CI](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml) |
 
 <table>
   <tr>
@@ -74,9 +74,11 @@ Five standalone, zero-dependency Python 3.12 repositories implementing the core 
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://github.com/Shemal2203/igaming-economy-simulator">
+      <a href="https://shemal2203.github.io/igaming-economy-simulator/">
         <img src="./assets/igaming_economy_preview.svg" alt="iGaming Economy Hold Convergence and 30-Day Cohort NGR Optimization" width="75%" />
       </a>
+      <br />
+      <a href="https://shemal2203.github.io/igaming-economy-simulator/"><img alt="Launch Interactive Simulator" src="https://img.shields.io/badge/Launch%20Interactive%20Simulator-%E2%86%92%20shemal2203.github.io%2Figaming--economy--simulator-38D39F?style=flat-square" /></a>
     </td>
   </tr>
 </table>
