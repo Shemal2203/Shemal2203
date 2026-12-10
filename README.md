@@ -5,14 +5,14 @@
 <p align="center">
   <a href="https://dr-danalytics.com/demo"><img alt="Live Nucleus Demo" src="https://img.shields.io/badge/Live%20Nucleus%20Demo-E5B45B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=0B1628" /></a>
   <a href="https://dr-danalytics.com/"><img alt="Dr.D-Analytics Services" src="https://img.shields.io/badge/Dr.D--Analytics%20Services-176A73?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" /></a>
-  <a href="https://dr-danalytics.com/intelligence/every-machine-must-earn-its-place"><img alt="Dr.D Intelligence" src="https://img.shields.io/badge/Dr.D%20Intelligence-14263D?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" /></a>
+  <a href="https://dr-danalytics.com/intelligence"><img alt="Dr.D Intelligence" src="https://img.shields.io/badge/Dr.D%20Intelligence-14263D?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" /></a>
   <a href="https://shemalbi.com/"><img alt="Personal Portfolio" src="https://img.shields.io/badge/Personal%20Portfolio-1F3A5F?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
   <a href="mailto:shemal@dr-danalytics.com"><img alt="Email Shemal" src="https://img.shields.io/badge/shemal%40dr--danalytics.com-24292F?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
 </p>
 
 ## Statistics First. Software Second. One Version of the Truth.
 
-I'm **Dr. Shemal Dave, PhD, PMP** — **Head of Business Intelligence & Analytics** at **Pong Game Studios** and **Founder of [Dr.D-Analytics Services](https://dr-danalytics.com/)**, creator of the **[Nucleus](https://dr-danalytics.com/platform)** analytics platform and author of **[Dr.D Intelligence](https://dr-danalytics.com/intelligence/every-machine-must-earn-its-place)**.
+I'm **Dr. Shemal Dave, PhD, PMP** — **Head of Business Intelligence & Analytics** at **Pong Game Studios** and **Founder of [Dr.D-Analytics Services](https://dr-danalytics.com/)**, creator of the **[Nucleus](https://dr-danalytics.com/platform)** analytics platform and author of **[Dr.D Intelligence](https://dr-danalytics.com/intelligence)**.
 
 My background combines five years of academic experimental-design consulting (PhD in Taguchi-method optimization) with over five years leading enterprise BI, predictive modeling, and applied AI engineering in production — building governed SQL metric layers, multi-site forecasting pipelines, and audited MCP servers that connect LLMs directly to enterprise data estates without definition drift.
 
@@ -94,7 +94,7 @@ flowchart LR
 | Period | Organization & Role | Key Architecture & Measurable Impact |
 | :--- | :--- | :--- |
 | **Jun 2024 – Present** | **Pong Game Studios** · *Head of Business Intelligence & Analytics* | Leads BI across **500+ land-based locations** and **$800M+ annual iGaming bet volume**; delivered **+19% GGR lift**, built the ensemble forecasting pipeline, and engineered the **MCP server estate wiring Claude into SQL Server, Oracle, and Jira** behind **Nucleus**. |
-| **2026 – Present** | **Dr.D-Analytics Services** · *Founder & Principal Architect* | Built the governed [**Nucleus**](https://dr-danalytics.com/demo) analytics umbrella (single SQL metric layer, 14 executive screens, Holt-Winters anomaly alerts, audited plain-English AI) and authors **Dr.D Intelligence**. |
+| **2026 – Present** | **Dr.D-Analytics Services** · *Founder & Principal Architect* | Built the governed [**Nucleus**](https://dr-danalytics.com/demo) analytics umbrella (single SQL metric layer, 14 executive screens, Holt-Winters anomaly alerts, audited plain-English AI) and authors **[Dr.D Intelligence](https://dr-danalytics.com/intelligence)**. |
 | **Oct 2022 – May 2024** | **Camden Door Controls** · *Technical Writer — Product Data & Reporting* | Independently built executive sales, quality, and barcode-fed live Power BI inventory dashboards; lifted quarterly revenue **+14%** and saved **~10 hrs/week** via Excel/VBA automation. |
 | **Aug 2020 – Jun 2022** | **Barnes & Noble Education (Bartleby)** · *Lead SME — Operations & BI Lead* | Scaled Bartleby Live Chat operations from **30 → 1,000+ daily student sessions**, built the operating KPI framework, and presented weekly Power BI reviews to US finance & executive leadership. |
 | **Sep 2014 – Oct 2019** | **Marwadi University** · *Assistant Professor & Statistical Consultant* | Taught engineering coursework and consulted for 5 years on **Taguchi experimental design**, regression modeling, and optimization. |
@@ -138,7 +138,7 @@ Based in the **Greater Toronto Area, Canada** — building governed analytics sy
 
 - **Try Nucleus Live:** [dr-danalytics.com/demo](https://dr-danalytics.com/demo)
 - **Advisory & Platform:** [dr-danalytics.com](https://dr-danalytics.com/)
-- **Research:** [Every Machine Must Earn Its Place](https://dr-danalytics.com/intelligence/every-machine-must-earn-its-place)
+- **Research:** [Dr.D Intelligence](https://dr-danalytics.com/intelligence)
 - **Portfolio:** [shemalbi.com](https://shemalbi.com/) · **Direct:** [shemal@dr-danalytics.com](mailto:shemal@dr-danalytics.com)
 
 ---
