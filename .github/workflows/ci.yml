@@ -32,7 +32,7 @@ jobs:
                   missing.append(clean)
           assert not missing, f'Missing local targets in README.md: {missing}'
           svgs = list(Path('assets').glob('*.svg'))
-          assert len(svgs) == 5, f'Expected 5 SVGs, found {len(svgs)}'
+          assert len(svgs) == 6, f'Expected 6 SVGs, found {len(svgs)}'
           for svg in svgs:
               ET.parse(svg)
           print(f'Verified {len(local)} local README targets and {len(svgs)} SVGs.')
